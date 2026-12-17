@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photo Viewer | One Bottle a Day</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="site-frame">
+    <nav class="navbar navbar-expand-md site-navbar">
+      <div class="container-fluid px-0">
+        <a class="navbar-brand brand-wrapper" href="../index.html">
+          <img src="../images/logo.png" alt="7-Day Habit Challenge logo featuring a crescent moon drinking a glass of water" class="site-logo">
+          <div class="brand-text-group">
+            <span class="brand-name">One Bottle a Day</span>
+          </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="../journal.html">Journal</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../takeaways.html">Takeaways</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="site-main">
+      <header class="page-intro">
+        <span class="kicker-label">Photo Viewer</span>
+        <h1>One Bottle a Day</h1>
+      </header>
+      <div class="image-viewer-stage" id="image-placeholder" aria-label="Selected full-size journal photo"></div>
+      <p class="viewer-back-link"><a href="../journal.html">&larr; Back to the journal</a></p>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://web-design-fall-2026.mplotkin.workers.dev/js/showImage.js"></script>
+  <script>showImage('#image-placeholder');</script>
+</body>
+</html>
